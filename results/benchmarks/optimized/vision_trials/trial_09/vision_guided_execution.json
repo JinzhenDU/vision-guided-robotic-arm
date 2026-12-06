@@ -1,0 +1,23 @@
+{
+  "execution_success": true,
+  "controlled_link": "panda_link8",
+  "desired_position_m": [
+    0.5500001358985901,
+    0.09910124244562768,
+    0.5512085516539816
+  ],
+  "actual_position_m": [
+    0.5479101811943153,
+    0.10537699337111318,
+    0.5523779929817303
+  ],
+  "position_error_mm": 6.71718343978329,
+  "surface_localization_error_mm": 1.5061083162745619,
+  "execution_response_time_s": 3.936925073999646,
+  "planning_time_ms": 12.432773,
+  "sampled_states": 57,
+  "invalid_states": 0,
+  "joint_path_length_rad": 0.8924045030256492,
+  "maximum_joint_error_rad": 0.009648441090248526,
+  "mean_joint_error_rad": 0.00668024344768906
+}

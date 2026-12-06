@@ -1,0 +1,10 @@
+{
+  "target_color": "blue",
+  "detection_count": 0,
+  "processing_time_ms": 0.7286449999810429,
+  "source_rgb_frame": "rgbd_camera/link/rgbd_camera",
+  "source_rgb_timestamp_s": 409.367,
+  "source_depth_timestamp_s": 409.367,
+  "coordinate_convention": "optical: x right, y down, z forward",
+  "detections": []
+}

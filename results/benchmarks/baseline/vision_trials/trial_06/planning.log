@@ -1,0 +1,14 @@
+
+===== VISION-GUIDED TARGET =====
+Surface position: [4.2984577178955075, 0.9308029817222534, 0.8494164239400364]
+Estimated center: [4.328457717895508, 0.9308029817222534, 0.8494164239400364]
+Localization error: 3894.734 mm
+Approach position: [4.328457717895508, 0.9308029817222534, 0.9994164239400364]
+
+Traceback (most recent call last):
+  File "/home/djz/vision-guided-robotic-arm/scripts/vision_guided_control.py", line 220, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "/home/djz/vision-guided-robotic-arm/scripts/vision_guided_control.py", line 79, in main
+    raise RuntimeError("Target outside test workspace")
+RuntimeError: Target outside test workspace

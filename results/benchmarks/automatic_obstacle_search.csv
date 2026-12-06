@@ -1,0 +1,3 @@
+condition,obstacle_x,obstacle_y,obstacle_z,obstacle_size_m,error_code,planning_time_s,sampled_states,invalid_states,joint_path_length_rad
+baseline,0.25,0.05,0.7,0.12,1,0.011567074,122,72,1.409704565292832
+obstacle_aware,0.25,0.05,0.7,0.12,1,0.025149119,240,0,3.6061462479536117

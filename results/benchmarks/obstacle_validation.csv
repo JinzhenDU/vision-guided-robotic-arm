@@ -1,0 +1,5 @@
+target,condition,error_code,planning_time_s,sampled_states,invalid_states,joint_path_length_rad
+1,baseline,1,0.011442073,32,0,0.5814293114465979
+1,obstacle_aware,1,0.011894960999999999,30,0,0.5765400562161646
+2,baseline,1,0.011512655,58,0,0.8148648338960018
+2,obstacle_aware,1,0.011439006,59,0,0.8154575695025384

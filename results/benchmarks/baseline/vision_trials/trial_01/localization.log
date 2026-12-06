@@ -1,0 +1,37 @@
+
+===== TARGET LOCALIZATION =====
+{
+  "target_color": "red",
+  "detection_count": 1,
+  "processing_time_ms": 10.19847599991408,
+  "source_rgb_frame": "rgbd_camera/link/rgbd_camera",
+  "source_rgb_timestamp_s": 1084.3,
+  "source_depth_timestamp_s": 1084.3,
+  "coordinate_convention": "optical: x right, y down, z forward",
+  "detections": [
+    {
+      "color": "red",
+      "bounding_box": [
+        69,
+        61,
+        68,
+        62
+      ],
+      "pixel_center": [
+        102,
+        92
+      ],
+      "area_px": 4059.5,
+      "valid_depth_pixels": 3930,
+      "position_camera_optical_m": [
+        -0.9308029817222534,
+        -0.44941642394003634,
+        4.448457717895508
+      ],
+      "depth_std_m": 0.10971482843160629
+    }
+  ]
+}
+
+Target localization: SUCCESS
+

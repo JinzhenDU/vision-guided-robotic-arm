@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.bak
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# ROS 2 build artifacts
+build/
+install/
+log/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.swp
+.DS_Store

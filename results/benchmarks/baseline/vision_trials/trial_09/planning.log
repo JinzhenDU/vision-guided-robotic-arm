@@ -1,0 +1,55 @@
+
+===== VISION-GUIDED TARGET =====
+Surface position: [0.5200001358985901, 0.09910124244562768, 0.4012085516539816]
+Estimated center: [0.5500001358985901, 0.09910124244562768, 0.4012085516539816]
+Localization error: 1.506 mm
+Approach position: [0.5500001358985901, 0.09910124244562768, 0.5512085516539816]
+\n===== ATTEMPT 1/10 =====
+IK error code: 1
+IK response time: 1.568 ms
+Planning error code: 1
+Error details: moveit_msgs.msg.MoveItErrorCodes(val=1, message='', source='')
+Sampled states: 57
+Invalid states: 0
+Valid trajectory found.
+
+===== VISION-GUIDED PLANNING RESULT =====
+{
+  "surface_position_base_m": [
+    0.5200001358985901,
+    0.09910124244562768,
+    0.4012085516539816
+  ],
+  "estimated_object_center_m": [
+    0.5500001358985901,
+    0.09910124244562768,
+    0.4012085516539816
+  ],
+  "surface_localization_error_mm": 1.5061083162745619,
+  "approach_position_base_m": [
+    0.5500001358985901,
+    0.09910124244562768,
+    0.5512085516539816
+  ],
+  "controlled_link": "panda_link8",
+  "ik_response_time_ms": 1.5682470002502669,
+  "ik_error_code": 1,
+  "joint_target_rad": [
+    0.015551004786400051,
+    -0.013838241418984685,
+    0.1615053889864463,
+    -1.7754399652696287,
+    0.002267056676854077,
+    1.7617820358791194,
+    0.17661474108208713
+  ],
+  "planning_error_code": 1,
+  "planning_time_ms": 14.125601999999999,
+  "sampled_states": 57,
+  "invalid_states": 0,
+  "joint_path_length_rad": 0.9041108469357445,
+  "execution_performed": false
+}
+
+Vision-guided planning success: True
+

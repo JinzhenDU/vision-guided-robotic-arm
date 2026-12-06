@@ -1,0 +1,36 @@
+{
+  "surface_position_base_m": [
+    0.5200001358985901,
+    0.09910124244562768,
+    0.4012085516539816
+  ],
+  "estimated_object_center_m": [
+    0.5500001358985901,
+    0.09910124244562768,
+    0.4012085516539816
+  ],
+  "surface_localization_error_mm": 1.5061083162745619,
+  "approach_position_base_m": [
+    0.5500001358985901,
+    0.09910124244562768,
+    0.5512085516539816
+  ],
+  "controlled_link": "panda_link8",
+  "ik_response_time_ms": 3.1201980000332696,
+  "ik_error_code": 1,
+  "joint_target_rad": [
+    0.00856421096410423,
+    -0.01385476327026602,
+    0.16843883260979484,
+    -1.7754416944892293,
+    0.002366450247975526,
+    1.761783197643615,
+    0.17654234334024851
+  ],
+  "planning_error_code": 1,
+  "planning_time_ms": 14.986196999999999,
+  "sampled_states": 57,
+  "invalid_states": 0,
+  "joint_path_length_rad": 0.8921332368800767,
+  "execution_performed": false
+}

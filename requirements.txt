@@ -1,0 +1,7 @@
+# Python dependencies used in development.
+# ROS 2 and MoveIt dependencies are installed separately.
+# Use the system Python compatible with ROS 2.
+
+numpy==2.3.5
+matplotlib==3.10.7
+opencv-python==4.10.0.84

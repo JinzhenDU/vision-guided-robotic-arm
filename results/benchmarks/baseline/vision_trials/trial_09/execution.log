@@ -1,0 +1,36 @@
+
+===== GENERATING TRAJECTORY =====
+Sampled states: 57
+Invalid states: 0
+
+===== EXECUTING TRAJECTORY =====
+
+===== MEASURING FINAL POSITION =====
+
+===== VISION-GUIDED EXECUTION RESULT =====
+{
+  "execution_success": true,
+  "controlled_link": "panda_link8",
+  "desired_position_m": [
+    0.5500001358985901,
+    0.09910124244562768,
+    0.5512085516539816
+  ],
+  "actual_position_m": [
+    0.5486869139839208,
+    0.09815160440507699,
+    0.5529325757334608
+  ],
+  "position_error_mm": 2.366140999993995,
+  "surface_localization_error_mm": 1.5061083162745619,
+  "execution_response_time_s": 3.939911747000224,
+  "planning_time_ms": 13.302865,
+  "sampled_states": 57,
+  "invalid_states": 0,
+  "joint_path_length_rad": 0.896146953433768,
+  "maximum_joint_error_rad": 0.00936133122537286,
+  "mean_joint_error_rad": 0.004208626198981478
+}
+
+Results saved to: /home/djz/vision-guided-robotic-arm/results/perception/vision_guided_execution.json
+

@@ -1,0 +1,41 @@
+Waiting for synchronized camera frames...
+
+===== RGB-D CAPTURE SUCCESS =====
+{
+  "width": 320,
+  "height": 240,
+  "rgb_frame": "rgbd_camera/link/rgbd_camera",
+  "depth_frame": "rgbd_camera/link/rgbd_camera",
+  "camera_info_frame": "rgbd_camera/link/rgbd_camera",
+  "depth_encoding": "32FC1",
+  "depth_unit": "m",
+  "camera_matrix": [
+    277.19133377075195,
+    0.0,
+    160.0,
+    0.0,
+    277.1913528442383,
+    120.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "distortion": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rgb_timestamp_s": 122.9,
+  "depth_timestamp_s": 122.9,
+  "sync_error_ms": 0.0,
+  "valid_depth_percentage": 41.1015625,
+  "minimum_depth_m": 0.6700001358985901,
+  "maximum_depth_m": 4.928246021270752,
+  "median_depth_m": 1.5293673276901245,
+  "processing_time_ms": 20.264995000161434
+}
+
+Results saved to: /home/djz/vision-guided-robotic-arm/results/perception
+

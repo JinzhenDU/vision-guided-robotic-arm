@@ -1,0 +1,35 @@
+{
+  "baseline_success_rate_percent": 50.0,
+  "optimized_success_rate_percent": 100.0,
+  "optimized_trials": 10,
+  "mean_position_error_mm": 4.97897612171983,
+  "std_position_error_mm": 1.9008189911889406,
+  "maximum_position_error_mm": 7.647031018297008,
+  "minimum_position_error_mm": 1.0130340925122476,
+  "mean_localization_error_mm": 1.5061083162745619,
+  "mean_end_to_end_time_s": 13.493459861399923,
+  "mean_execution_time_s": 3.8900430111998956,
+  "planner_results": {
+    "RRTConnect": {
+      "total_trials": 30,
+      "successful_trials": 30,
+      "success_rate_percent": 100.0,
+      "mean_planning_time_ms": 14.6324877,
+      "mean_path_length_rad": 0.9288055027710914
+    },
+    "RRTstar": {
+      "total_trials": 30,
+      "successful_trials": 30,
+      "success_rate_percent": 100.0,
+      "mean_planning_time_ms": 2001.0582818666667,
+      "mean_path_length_rad": 0.9245503173228313
+    },
+    "PRM": {
+      "total_trials": 30,
+      "successful_trials": 30,
+      "success_rate_percent": 100.0,
+      "mean_planning_time_ms": 16.276959966666666,
+      "mean_path_length_rad": 0.9313789859964638
+    }
+  }
+}
