@@ -24,12 +24,12 @@
     0.0,
     0.0
   ],
-  "rgb_timestamp_s": 1026.667,
-  "depth_timestamp_s": 1026.667,
+  "rgb_timestamp_s": 143.734,
+  "depth_timestamp_s": 143.734,
   "sync_error_ms": 0.0,
   "valid_depth_percentage": 41.1015625,
   "minimum_depth_m": 0.6700001358985901,
   "maximum_depth_m": 4.928246021270752,
   "median_depth_m": 1.5293673276901245,
-  "processing_time_ms": 21.7928510001002
+  "processing_time_ms": 14.321372000040355
 }

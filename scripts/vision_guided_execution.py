@@ -65,18 +65,40 @@ def main():
 
         print("\n===== GENERATING TRAJECTORY =====")
 
-        result = node.plan(joints)
+        found = False
 
-        if result.error_code.val != 1:
-            raise RuntimeError("Motion planning failed")
+        for attempt in range(1, 11):
 
-        samples, invalid, length = node.validate(result)
+            print(f"Planning attempt {attempt}/10")
 
-        print(f"Sampled states: {samples}")
-        print(f"Invalid states: {invalid}")
+            result = node.plan(
+                joints,
+                planner_id="RRTConnectkConfigDefault",
+                allowed_time=5.0,
+                attempts=3
+            )
 
-        if samples == 0 or invalid != 0:
-            raise RuntimeError("Trajectory validation failed")
+            print(f"Planning error code: {result.error_code.val}")
+
+            if result.error_code.val != 1:
+                print(result.error_code)
+                continue
+
+            samples, invalid, length = node.validate(result)
+
+            print(f"Sampled states: {samples}")
+            print(f"Invalid states: {invalid}")
+            print(f"Path length: {length:.4f} rad")
+
+            if samples > 0 and invalid == 0:
+                found = True
+                print("Valid obstacle-aware trajectory found.")
+                break
+
+        if not found:
+            raise RuntimeError(
+                "No valid trajectory after 10 attempts"
+            )
 
         trajectory = result.planned_trajectory
         jt = trajectory.joint_trajectory
