@@ -1,0 +1,253 @@
+{
+  "objects": [
+    {
+      "header": {
+        "stamp": {
+          "sec": 0,
+          "nanosec": 0
+        },
+        "frame_id": "world"
+      },
+      "pose": {
+        "position": {
+          "x": 0.55,
+          "y": 0.1,
+          "z": 0.4
+        },
+        "orientation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        }
+      },
+      "id": "red_target",
+      "type": {
+        "key": "",
+        "db": ""
+      },
+      "primitives": [
+        {
+          "type": 1,
+          "dimensions": [
+            0.06,
+            0.06,
+            0.06
+          ],
+          "polygon": {
+            "points": []
+          }
+        }
+      ],
+      "primitive_poses": [
+        {
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "orientation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        }
+      ],
+      "meshes": [],
+      "mesh_poses": [],
+      "planes": [],
+      "plane_poses": [],
+      "subframe_names": [],
+      "subframe_poses": [],
+      "operation": "\u0000"
+    },
+    {
+      "header": {
+        "stamp": {
+          "sec": 0,
+          "nanosec": 0
+        },
+        "frame_id": "world"
+      },
+      "pose": {
+        "position": {
+          "x": 0.30400000000000005,
+          "y": -0.09733333333333333,
+          "z": 0.34863477913832225
+        },
+        "orientation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        }
+      },
+      "id": "vision_demo_obstacle",
+      "type": {
+        "key": "",
+        "db": ""
+      },
+      "primitives": [
+        {
+          "type": 1,
+          "dimensions": [
+            0.12,
+            0.12,
+            0.6972695582766445
+          ],
+          "polygon": {
+            "points": []
+          }
+        }
+      ],
+      "primitive_poses": [
+        {
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "orientation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        }
+      ],
+      "meshes": [],
+      "mesh_poses": [],
+      "planes": [],
+      "plane_poses": [],
+      "subframe_names": [],
+      "subframe_poses": [],
+      "operation": "\u0000"
+    },
+    {
+      "header": {
+        "stamp": {
+          "sec": 0,
+          "nanosec": 0
+        },
+        "frame_id": "world"
+      },
+      "pose": {
+        "position": {
+          "x": 0.48533333333333334,
+          "y": -0.049777777777777775,
+          "z": 1.0072695582766444
+        },
+        "orientation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        }
+      },
+      "id": "vision_floating_obstacle",
+      "type": {
+        "key": "",
+        "db": ""
+      },
+      "primitives": [
+        {
+          "type": 1,
+          "dimensions": [
+            0.18,
+            0.18,
+            0.12
+          ],
+          "polygon": {
+            "points": []
+          }
+        }
+      ],
+      "primitive_poses": [
+        {
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "orientation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        }
+      ],
+      "meshes": [],
+      "mesh_poses": [],
+      "planes": [],
+      "plane_poses": [],
+      "subframe_names": [],
+      "subframe_poses": [],
+      "operation": "\u0000"
+    },
+    {
+      "header": {
+        "stamp": {
+          "sec": 0,
+          "nanosec": 0
+        },
+        "frame_id": "world"
+      },
+      "pose": {
+        "position": {
+          "x": 0.25,
+          "y": 0.0,
+          "z": -0.031
+        },
+        "orientation": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "w": 1.0
+        }
+      },
+      "id": "workspace_ground",
+      "type": {
+        "key": "",
+        "db": ""
+      },
+      "primitives": [
+        {
+          "type": 1,
+          "dimensions": [
+            1.6,
+            1.6,
+            0.06
+          ],
+          "polygon": {
+            "points": []
+          }
+        }
+      ],
+      "primitive_poses": [
+        {
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "orientation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0,
+            "w": 1.0
+          }
+        }
+      ],
+      "meshes": [],
+      "mesh_poses": [],
+      "planes": [],
+      "plane_poses": [],
+      "subframe_names": [],
+      "subframe_poses": [],
+      "operation": "\u0000"
+    }
+  ],
+  "colors": []
+}

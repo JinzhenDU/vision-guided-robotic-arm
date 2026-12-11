@@ -61,8 +61,17 @@ The pipeline consists of:
 
 ![Target Detection](results/perception/detection_red.png)
 
-The recorded robotic arm demonstration is available in the
-[video directory](videos/).
+### Robotic Arm Demonstration Videos
+
+| Demonstration | Video |
+|---|---|
+| Demo 1 | [Watch video](videos/vision_guided_demo1.mp4) |
+| Demo 2 | [Watch video](videos/vision_guided_demo2.mp4) |
+| Demo 3 — Two-obstacle avoidance | [Watch video](videos/vision_guided_demo3.mp4) |
+
+The third demonstration uses a grounded obstacle and an
+enlarged floating obstacle to create a constrained workspace
+for collision-aware robotic arm motion.
 
 ## Experimental Evaluation
 
@@ -132,6 +141,38 @@ scene produced a trajectory with zero invalid sampled states.
 | Planning time | 11.57 ms | 25.15 ms |
 
 ![Obstacle Avoidance](figures/07_obstacle_avoidance.png)
+
+### 6. Multi-Obstacle Vision-Guided Motion
+
+The perception-to-motion pipeline was evaluated in a
+constrained workspace containing two obstacles.
+
+The robotic arm successfully reached the vision-guided
+target with a Cartesian positioning error of 6.381 mm.
+All 166 sampled trajectory states passed collision validation.
+
+| Metric | Result |
+|---|---:|
+| Execution success | Yes |
+| Cartesian positioning error | 6.381 mm |
+| Target surface localization error | 1.506 mm |
+| Motion planning time | 16.002 ms |
+| Execution response time | 9.942 s |
+| Validated trajectory states | 166 |
+| Invalid sampled states | 0 |
+| Joint-space path length | 3.090 rad |
+| Maximum joint error | 0.00755 rad |
+
+The final positioning error remained within the predefined
+10 mm tolerance.
+
+- [Demonstration video](videos/vision_guided_demo3.mp4)
+- [Execution results](results/benchmarks/demo3_execution.json)
+- [Planning scene configuration](results/benchmarks/demo3_planning_scene.json)
+
+These results represent one successful execution in the
+final two-obstacle configuration rather than a statistical
+evaluation across multiple trials.
 
 ## Technologies
 
